@@ -1,0 +1,23 @@
+<div class="container">
+
+  <button
+    class="btn-principal"
+    [class.btn-borrar]="hayCargados"
+    [disabled]="estado === 'cargando'"
+    (click)="manejarBoton()">
+    {{ textoBoton }}
+  </button>
+
+  <div *ngIf="estado === 'exito'">
+    <app-lista [items]="items"></app-lista>
+  </div>
+
+  <div *ngIf="estado !== 'exito'" class="sin-datos">
+    <p>No hay datos</p>
+  </div>
+
+  <hr class="divisor">
+
+  <app-estado [estado]="estado"></app-estado>
+
+</div>

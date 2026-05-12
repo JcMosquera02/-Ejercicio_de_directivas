@@ -1,0 +1,5 @@
+<div class="estado-wrapper" [ngSwitch]="estado">
+  <p *ngSwitchCase="'pendiente'" class="estado-texto">Pendiente...</p>
+  <p *ngSwitchCase="'cargando'" class="estado-texto">Cargando...</p>
+  <p *ngSwitchCase="'exito'" class="estado-texto">rutina listo</p>
+</div>
